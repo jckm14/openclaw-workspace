@@ -1,0 +1,22 @@
+# OpenClaw live/private workspace files
+.openclaw/
+.openclaw-repair/
+
+# Personal memory and identity
+MEMORY.md
+USER.md
+IDENTITY.md
+DREAMS.md
+TOOLS.md
+memory/
+
+# Local environment-specific config
+brave-voice-config.json5
+BOOTSTRAP.md
+
+# Generated/local media artifacts
+voice-samples/
+
+# Common local noise
+.DS_Store
+Thumbs.db
