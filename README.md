@@ -4,6 +4,8 @@ A [Claude Code](https://claude.ai/claude-code) skill for maintaining and optimiz
 
 [中文文档 →](README_CN.md)
 
+> **Note:** This repository is a sanitized, shareable OpenClaw workspace example. Personal memory, identity, runtime state, local configs, and generated artifacts are intentionally excluded.
+
 ---
 
 ## What is this?
